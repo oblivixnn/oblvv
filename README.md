@@ -15,4 +15,4 @@
   <h3 align="center"> 
   please consider supporting me , as all funds go toward my medical treatment .
     <h3 align="center"> 
-https://oblivscommssp.straw.page
+https://adivineintervention.straw.page
